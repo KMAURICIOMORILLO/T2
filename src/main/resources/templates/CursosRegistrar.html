@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>Lista de Cursos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container mt-5">
+   
+    <div class="mt-5">
+        <h3 class="mb-4">Registro de Cursos</h3>
+		<div class="card shadow-sm">
+            <div class="card-body">
+                
+				<form action="/curso/register" method="post">
+					
+					<div class="form-group">
+						<label for="nombreCurso">Nombre del curso</label>
+						<input type="text" class="form-control" 
+							id="nombreCurso" name="nombreCurso" placeholder="Ingrese el nombre">
+					</div>
+					
+					<br>
+					
+					<button type="submit" class="btn btn-primary">Registrar Curso</button>
+					
+				</form>				
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

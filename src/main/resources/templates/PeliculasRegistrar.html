@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>Lista de Peliculas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container mt-5">
+   
+    <div class="mt-5">
+        <h3 class="mb-4">Registro de Peliculas</h3>
+		<div class="card shadow-sm">
+            <div class="card-body">
+                
+				<form action="/pelicula/register" method="post">
+					
+					<div class="form-group">
+						<label for="nombrePelicula">Nombre</label>
+						<input type="text" class="form-control" 
+							id="nombrePelicula" name="nombrePelicula" placeholder="Ingrese el nombre">
+							
+						<label for="directorPelicula">Director</label>
+						<input type="text" class="form-control" 
+						id="directorPelicula" name="directorPelicula" placeholder="Ingrese el nombre">
+						
+						<label for="fechaestrenoPelicula">Fecha Estreno</label>
+						<input type="date" class="form-control" 
+						id="fechaestrenoPelicula" name="fechaestrenoPelicula" placeholder="Ingrese fecha etreno">
+														
+					</div>
+					
+					<br>
+					
+					<button type="submit" class="btn btn-primary">Registrar Pelicula</button>
+					
+				</form>				
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
